@@ -38,11 +38,11 @@
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=shiquda&theme=vue-dark&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shiquda&theme=vue-dark&show_icons=true&hide=SCSS,CSS,Jupyter%20Notebook&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#15](https://github.com/shiquda/shiquda_UserScript/pull/15) in [shiquda/shiquda_UserScript](https://github.com/shiquda/shiquda_UserScript)
-2. 💪 Opened PR [#15](https://github.com/shiquda/shiquda_UserScript/pull/15) in [shiquda/shiquda_UserScript](https://github.com/shiquda/shiquda_UserScript)
-3. 🔒 Closed issue [#11](https://github.com/shiquda/thunderbird-vericode/issues/11) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
-4. 🗣 Commented on [#13](https://github.com/shiquda/thunderbird-vericode/issues/13#issuecomment-7975422488) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
-5. 🎉 Merged PR [#9](https://github.com/shiquda/moonleaf/pull/9) in [shiquda/moonleaf](https://github.com/shiquda/moonleaf)
+1. 💪 Opened PR [#15](https://github.com/shiquda/thunderbird-vericode/pull/15) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
+2. 🎉 Merged PR [#15](https://github.com/shiquda/shiquda_UserScript/pull/15) in [shiquda/shiquda_UserScript](https://github.com/shiquda/shiquda_UserScript)
+3. 💪 Opened PR [#15](https://github.com/shiquda/shiquda_UserScript/pull/15) in [shiquda/shiquda_UserScript](https://github.com/shiquda/shiquda_UserScript)
+4. 🔒 Closed issue [#11](https://github.com/shiquda/thunderbird-vericode/issues/11) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
+5. 🗣 Commented on [#13](https://github.com/shiquda/thunderbird-vericode/issues/13#issuecomment-7975422488) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
 <!--END_SECTION:activity-->
 
 <picture>
