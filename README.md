@@ -38,11 +38,11 @@
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=shiquda&theme=vue-dark&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shiquda&theme=vue-dark&show_icons=true&hide=SCSS,CSS,Jupyter%20Notebook&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#17](https://github.com/shiquda/thunderbird-vericode/pull/17) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
-2. 🎉 Merged PR [#16](https://github.com/shiquda/thunderbird-vericode/pull/16) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
-3. 💪 Opened PR [#16](https://github.com/shiquda/thunderbird-vericode/pull/16) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
-4. 🔒 Closed issue [#13](https://github.com/shiquda/thunderbird-vericode/issues/13) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
-5. 🎉 Merged PR [#14](https://github.com/shiquda/thunderbird-vericode/pull/14) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
+1. 💪 Opened PR [#129](https://github.com/Mindbaz/awesome-opensource-email/pull/129) in [Mindbaz/awesome-opensource-email](https://github.com/Mindbaz/awesome-opensource-email)
+2. 🎉 Merged PR [#17](https://github.com/shiquda/thunderbird-vericode/pull/17) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
+3. 💪 Opened PR [#17](https://github.com/shiquda/thunderbird-vericode/pull/17) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
+4. 🎉 Merged PR [#16](https://github.com/shiquda/thunderbird-vericode/pull/16) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
+5. 💪 Opened PR [#16](https://github.com/shiquda/thunderbird-vericode/pull/16) in [shiquda/thunderbird-vericode](https://github.com/shiquda/thunderbird-vericode)
 <!--END_SECTION:activity-->
 
 <picture>
